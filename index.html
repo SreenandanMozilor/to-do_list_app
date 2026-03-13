@@ -10,18 +10,18 @@
 
 <body>
     <header>
-        DOTEE
+        <h1>DOTEE.</h1>
     </header>
-    <div class="todo-container">
-        <h1>My Tasks</h1>
-        <div class="input-group">
-            <input type="text" id="todo-input" placeholder="What needs to be done?">
-            <button id="add_task">Add Task</button>
+    <div class="todoContainer">
+        <h2>Your Tasks for:  <time datetime="2026-03-13">13th March 2026</time></h2>
+        <div class="inputGroup">
+            <input type="text" id="todoInput" placeholder="What needs to be done?">
         </div>
+        <button id = "completed"></button>
+        <button id = "addTask" >Add Task</button>
+        <ul id = "todoList" ></ul>
 
-        <ul id="todo-list"></ul>
-
-        <button id="clear-completed">Clear Completed</button>
+        <button id="clearCompleted">Clear Completed</button>
     </div>
     <script src="script.js"></script>
 </body>
