@@ -1,15 +1,16 @@
-*{
-    margin-left: 0rem;
-    padding:0;
-    box-sizing:border-box;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-html{
+html {
     scroll-behavior: smooth;
 }
 
 header {
     background-color: black;
+    padding: 0.5rem 0;
 }
 
 h1 {
@@ -20,23 +21,107 @@ h1 {
 
 h2, h3 {
     color: black;
-    font-family: san system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    margin-left: 1rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 1rem;
 }
 
-.statusDot{
-    display:inline-block;
-    width:12px;
-    height:12px;
-    border-radius:50%;
-    margin-right:10px;
-    cursor:pointer;
+.todoContainer {
+    max-width: 600px;
+    margin: 0 auto;
 }
 
-.completedDot{
-    background-color:green;
+.inputGroup {
+    display: flex;
+    gap: 8px;
+    margin: 1rem;
 }
 
-.incompleteDot{
-    background-color:red;
+.inputGroup input {
+    flex: 1;
+    padding: 8px 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.inputGroup button, .actions button {
+    padding: 8px 14px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    background-color: black;
+    color: white;
+}
+
+.inputGroup button:hover, .actions button:hover {
+    background-color: #333;
+}
+
+.statusDot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 10px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.completedDot {
+    background-color: green;
+}
+
+.incompleteDot {
+    background-color: red;
+}
+
+.completed-item .task-text {
+    text-decoration: line-through;
+    color: #888;
+}
+
+li {
+    list-style: none;
+    margin: 10px 1rem;
+    display: flex;
+    align-items: center;
+    animation: slideIn 0.3s ease; /* Simple animation when task appears */
+}
+
+.task-text {
+    flex: 1;
+    cursor: pointer;
+}
+
+.delete-btn {
+    padding: 4px 10px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: white;
+}
+
+.delete-btn:hover {
+    background-color: #fee;
+    border-color: red;
+}
+
+/* Style for the inline edit input field */
+.edit-input {
+    flex: 1;
+    padding: 2px 6px;
+    font-size: 1rem;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+.actions {
+    margin: 1rem;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-10px); }
+    to { opacity: 1; transform: translateX(0); }
 }

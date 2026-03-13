@@ -2,7 +2,7 @@
 <html lang="en">
 
 <head>
-    <meta name="viewport" content="width=device-width initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta charset="UTF-8">
     <title>To-Do List Application</title>
     <link rel="stylesheet" href="styles.css">
@@ -13,17 +13,22 @@
         <h1>DOTEE.</h1>
     </header>
     <div class="todoContainer">
-        <h2>Your Tasks for:  <time datetime="2026-03-13">13th March 2026</time></h2>
+        <h2>Your Tasks for: <time datetime="2026-03-14">14th March 2026</time></h2>
+
         <div class="inputGroup">
             <input type="text" id="todoInput" placeholder="What needs to be done?">
+            <button id="addTask">Add Task</button>
         </div>
-        <button id = "completed"></button>
-        <button id = "addTask" >Add Task</button>
-        <ul id = "todoList" ></ul>
 
-        <button id="clearCompleted">Clear Completed</button>
+
+        <ul id="todoList"></ul>
+
+        <div class="actions">
+            <button id="clearCompleted">Clear Completed</button>
+        </div>
     </div>
-    <script src="script.js"></script>
+
+    <script src="scripts.js"></script>
 </body>
 
 </html>
